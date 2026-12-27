@@ -1,0 +1,5 @@
+Playing-card SVG artwork
+
+Card face, joker, and original back artwork was supplied in the poker-qr folder and generated with Adrian Kennard’s playing-card artwork at https://www.me.uk/cards/. The source page identifies the deck as CC0.
+
+The blue backs are color-adjusted copies of the supplied 1B.svg diamond pattern; its vector paths and layout are retained.
